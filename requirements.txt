@@ -1,0 +1,4 @@
+streamlit==1.68.0
+langchain==1.6.0
+langchain-groq==1.2.1
+python-dotenv==1.2.4
